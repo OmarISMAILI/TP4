@@ -53,4 +53,7 @@
 
 ![img_11.png](img_11.png)
 
+### 6.2 Implémentation du service (src/app/services/product.service.ts)
+
+![img_12.png](img_12.png)
 
