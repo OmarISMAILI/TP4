@@ -17,3 +17,6 @@
 Génération de deux composants distincts pour la page d'accueil et le catalogue de produits :
 
 ![img_2.png](img_2.png)
+##### 4.2 Configuration des routes dans app.routes.ts
+Définition des règles de navigation dans le fichier src/app/app.routes.ts :
+![img_3.png](img_3.png)
