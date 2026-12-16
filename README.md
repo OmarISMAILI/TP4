@@ -57,3 +57,9 @@
 
 ![img_12.png](img_12.png)
 
+### 6.3 Injection du service dans ProductsComponent
+
+![img_13.png](img_13.png)
+
+#### Products page
+![img_14.png](img_14.png)
