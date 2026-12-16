@@ -19,4 +19,22 @@ Génération de deux composants distincts pour la page d'accueil et le catalogue
 ![img_2.png](img_2.png)
 ##### 4.2 Configuration des routes dans app.routes.ts
 Définition des règles de navigation dans le fichier src/app/app.routes.ts :
+
 ![img_3.png](img_3.png)
+
+##### 4.3 Barre de navigation globale dans app.component.html 
+Importation de RouterOutlet et RouterLink :
+
+![img_4.png](img_4.png)
+
+Insertion du code HTML dans app.html :
+
+![img_5.png](img_5.png)
+
+Page d'acceuil
+
+![img_6.png](img_6.png)
+
+Page de produits :
+
+![img_7.png](img_7.png)
