@@ -57,9 +57,25 @@
 
 ![img_12.png](img_12.png)
 
-### 6.3 Injection du service dans ProductsComponent
+### 6.3 Injection du service dans Products
 
 ![img_13.png](img_13.png)
 
 #### Products page
 ![img_14.png](img_14.png)
+
+## Étape 6 : Interconnexion avec un Backend HTTP Spring Boot &  CORS 
+
+### 7.1 Déclaration de HttpClient dans app.config.ts
+
+#### Activation du client HTTP (provideHttpClient) dans la configuration principale d'Angular 19 (mode standalone) :
+
+![img_15.png](img_15.png)
+
+### 7.2 Refactorisation de ProductService avec HttpClient & RxJS
+
+![img_16.png](img_16.png)
+
+### 7.3 Souscription aux Observables dans le composant 
+
+![img_17.png](img_17.png)
