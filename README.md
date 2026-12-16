@@ -43,6 +43,9 @@
 
 ![img_9.png](img_9.png)
 
+### 5.2 Template HTML avec le contrôle de flux (src/app/products/products.html)
+
+![img_10.png](img_10.png)
 
 
 
