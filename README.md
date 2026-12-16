@@ -1,6 +1,6 @@
 # Activité Pratique N°4 - Angular Framework
 
-## 3. Étape 2 : Intégration de Bootstrap & Bootstrap Icons 
+## Étape 2 : Intégration de Bootstrap & Bootstrap Icons 
 
 ### Pour offrir une interface élégante et moderne, nous allons intégrer la bibliothèque CSS Bootstrap.
 
@@ -10,7 +10,7 @@
 ### 3.2 Importation dans le fichier de style global 
 ![img_1.png](img_1.png)
 
-## 4. Étape 3 : Composants Standalone et Routage 
+## Étape 3 : Composants Standalone et Routage 
 ### 4.1 Génération des composants
 #### Génération de deux composants distincts pour la page d'accueil et le catalogue de produits :
 
@@ -37,7 +37,7 @@
 
 ![img_7.png](img_7.png)
 
-## 5. Étape 4 : Gestion de la vue produits et nouvelle syntaxe  Angular 19 
+## Étape 4 : Gestion de la vue produits et nouvelle syntaxe  Angular 19 
 
 ### 5.1 Logique du composant (src/app/products/products.ts)
 
@@ -47,5 +47,10 @@
 
 ![img_10.png](img_10.png)
 
+## Étape 5 : Refactorisation avec un Service Angular 
+#### Mise en œuvre du principe de séparation des préoccupations (SoC) via la délégation de la gestion du catalogue à un service Angular.
+### 6.1 Génération du service
+
+![img_11.png](img_11.png)
 
 
