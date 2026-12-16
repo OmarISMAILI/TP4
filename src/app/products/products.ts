@@ -1,9 +1,14 @@
-import { Component } from '@angular/core';
-
+import { Component, OnInit } from '@angular/core';
 @Component({
-  imports: [],
   selector: 'app-products',
-  styleUrl: './products.css',
+  standalone: true,
+  imports: [],
   templateUrl: './products.html',
+  styleUrl: './products.css'
 })
-export class Products {}
+export class Products implements OnInit {
+  products: any;
+  ngOnInit(): void {
+    // Les données seront initialisées ici
+  }
+}

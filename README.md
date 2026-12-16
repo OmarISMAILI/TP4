@@ -1,40 +1,48 @@
 # Activité Pratique N°4 - Angular Framework
 
-### 3. Étape 2 : Intégration de Bootstrap & Bootstrap Icons 
+## 3. Étape 2 : Intégration de Bootstrap & Bootstrap Icons 
 
-#### Pour offrir une interface élégante et moderne, nous allons intégrer la bibliothèque CSS Bootstrap.
+### Pour offrir une interface élégante et moderne, nous allons intégrer la bibliothèque CSS Bootstrap.
 
-##### 3.1 Installation des dépendances NPM
+### 3.1 Installation des dépendances NPM
 ![img.png](img.png)
 
-##### 3.2 Importation dans le fichier de style global 
+### 3.2 Importation dans le fichier de style global 
 ![img_1.png](img_1.png)
 
-##### 3.2 Importation dans le fichier de style global 
-
-### 4. Étape 3 : Composants Standalone et Routage 
-##### 4.1 Génération des composants
-Génération de deux composants distincts pour la page d'accueil et le catalogue de produits :
+## 4. Étape 3 : Composants Standalone et Routage 
+### 4.1 Génération des composants
+#### Génération de deux composants distincts pour la page d'accueil et le catalogue de produits :
 
 ![img_2.png](img_2.png)
-##### 4.2 Configuration des routes dans app.routes.ts
-Définition des règles de navigation dans le fichier src/app/app.routes.ts :
+### 4.2 Configuration des routes dans app.routes.ts
+#### Définition des règles de navigation dans le fichier src/app/app.routes.ts :
 
 ![img_3.png](img_3.png)
 
-##### 4.3 Barre de navigation globale dans app.component.html 
-Importation de RouterOutlet et RouterLink :
+### 4.3 Barre de navigation globale dans app.component.html 
+#### Importation de RouterOutlet et RouterLink :
 
 ![img_4.png](img_4.png)
 
-Insertion du code HTML dans app.html :
+#### Insertion du code HTML dans app.html :
 
 ![img_5.png](img_5.png)
 
-Page d'acceuil
+#### Page d'acceuil
 
 ![img_6.png](img_6.png)
 
-Page de produits :
+#### Page de produits :
 
 ![img_7.png](img_7.png)
+
+## 5. Étape 4 : Gestion de la vue produits et nouvelle syntaxe  Angular 19 
+
+### 5.1 Logique du composant (src/app/products/products.ts)
+
+![img_9.png](img_9.png)
+
+
+
+
