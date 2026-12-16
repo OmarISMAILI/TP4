@@ -1,0 +1,19 @@
+# Activité Pratique N°4 - Angular Framework
+
+### 3. Étape 2 : Intégration de Bootstrap & Bootstrap Icons 
+
+#### Pour offrir une interface élégante et moderne, nous allons intégrer la bibliothèque CSS Bootstrap.
+
+##### 3.1 Installation des dépendances NPM
+![img.png](img.png)
+
+##### 3.2 Importation dans le fichier de style global 
+![img_1.png](img_1.png)
+
+##### 3.2 Importation dans le fichier de style global 
+
+### 4. Étape 3 : Composants Standalone et Routage 
+##### 4.1 Génération des composants
+Génération de deux composants distincts pour la page d'accueil et le catalogue de produits :
+
+![img_2.png](img_2.png)
